@@ -1,0 +1,22 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [],
+  "flagWords": [],
+  "userWords": [
+    "outqueue",
+    "zxvf",
+    "zxvf",
+    "zxvf",
+    "zxvf",
+    "zxvf",
+    "zxvf",
+    "zxvf",
+    "zxvf",
+    "zxvf",
+    "zxvf",
+    "zxvf",
+    "zxvf"
+  ],
+  "ignoreWords": ["fastapi", "venv", "hoge", "yeon"]
+}
